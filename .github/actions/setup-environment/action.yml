@@ -225,6 +225,7 @@ runs:
         ruff --version
         mypy --version
         gersemi --version
+        cmake --version
         cl
         clang-format --version
         clang-tidy --version
@@ -241,6 +242,7 @@ runs:
         ruff --version
         mypy --version
         gersemi --version
+        cmake --version
         clang++ --version
         clang-format --version
         clang-tidy --version
